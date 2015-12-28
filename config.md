@@ -22,7 +22,7 @@ island:
    # OR RESET YOUR WORLD
    # Value must be an even number
 
-   distance: 600
+   distance: 300
 
    # Default protection range (even number). Min = 0, Recommended = 100
    # Value must be at least 16 blocks less than the island distance unless you set
@@ -30,7 +30,7 @@ island:
    # Use this permission to set for different groups: askyblock.island.range.<number>
    # Larger values will take longer to calculate the island level
    # Admins can change protection sizes for players individually using /asadmin setrange
-   protectionRange: 300
+   protectionRange: 150
 
    # If you want to have protection range = distance set the following to true.
    # It may result in incomplete deletion of islands. Not recommended, but not fatal.
@@ -394,7 +394,7 @@ general:
 
    # Starting money - this is how much money new players will have as their
    # balance at the start of an island. 
-   startingmoney: 500.00
+   startingmoney: 50.00
 
    # Reset Challenges - if this is true, player's challenges will reset when they
    # reset an island
@@ -684,7 +684,7 @@ schematicsection:
       # if it lags
       usephysics: true    
     # Additional heading names can be anything you like, but must be unique
-  island:
+    island:
       # Icon - if this is missing or wrong, it will be a MAP
       icon: GRASS
       # Order of preference in listing
@@ -721,3 +721,4 @@ schematicsection:
       # if it lags
       usephysics: true    
     # Additional heading names can be anything you like, but must be unique
+      
