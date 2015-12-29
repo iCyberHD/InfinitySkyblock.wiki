@@ -22,7 +22,7 @@ island:
    # OR RESET YOUR WORLD
    # Value must be an even number
 
-   distance: 300
+   distance: 600
 
    # Default protection range (even number). Min = 0, Recommended = 100
    # Value must be at least 16 blocks less than the island distance unless you set
@@ -30,7 +30,7 @@ island:
    # Use this permission to set for different groups: askyblock.island.range.<number>
    # Larger values will take longer to calculate the island level
    # Admins can change protection sizes for players individually using /asadmin setrange
-   protectionRange: 150
+   protectionRange: 300
 
    # If you want to have protection range = distance set the following to true.
    # It may result in incomplete deletion of islands. Not recommended, but not fatal.
